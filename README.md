@@ -6,67 +6,65 @@ The focus of this app is clean logic, responsive UI updates, and predictable gam
 
 ## 🚀 Tech Stack
 
-React
+* React
 
-JavaScript
+* JavaScript
 
-HTML
+* HTML
 
-CSS
+* CSS
 
 ## 🎮 Features
 
-Two-player gameplay (X vs O)
+* Two-player gameplay (X vs O)
 
-Win detection logic
+* Win detection logic
 
-Draw detection
+* Draw detection
 
-Game reset functionality
+* Game reset functionality
 
-Responsive layout
+* Responsive layout
 
 ## ⚙️ Setup & Installation
 
-Clone the repository
+* Clone the repository
 
-git clone https://github.com/your-username/react-tic-tac-toe.git
+* git clone https://github.com/your-username/react-tic-tac-toe.git
 
+* Install dependencies
 
-Install dependencies
+* npm install
 
-npm install
+* Run the app
 
+* npm start
 
-Run the app
-
-npm start
-
-
-Open in browser
-Navigate to http://localhost:3000
+* Open in browser
+  
+* Navigate to http://localhost:3000
 
 ## 🎯 Purpose
 
 This project was built to:
 
-Practice React fundamentals
+* Practice React fundamentals
 
-Work with state and conditional rendering
+* Work with state and conditional rendering
 
-Implement game logic in a clean and readable way
+* Implement game logic in a clean and readable way
 
-Improve component structure
+* Improve component structure
 
 ## 🛠️ Possible Enhancements
 
-Add score tracking
+* Add score tracking
 
-Highlight winning combinations
+* Highlight winning combinations
 
-Add single-player mode with AI
+* Add single-player mode with AI
 
-Improve animations and styling
+* Improve animations and styling
 
 ## 🤝 Contributions
 
