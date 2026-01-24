@@ -1,70 +1,73 @@
-# Getting Started with Create React App
+## ❌⭕ Tic Tac Toe (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is a simple Tic Tac Toe game built with React. It was created to practice core React concepts such as component-based design, state management, and user interaction handling.
 
-## Available Scripts
+The focus of this app is clean logic, responsive UI updates, and predictable game behavior.
 
-In the project directory, you can run:
+## 🚀 Tech Stack
 
-### `npm start`
+React
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+JavaScript
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+HTML
 
-### `npm test`
+CSS
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🎮 Features
 
-### `npm run build`
+Two-player gameplay (X vs O)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Win detection logic
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Draw detection
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Game reset functionality
 
-### `npm run eject`
+Responsive layout
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## ⚙️ Setup & Installation
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Clone the repository
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+git clone https://github.com/your-username/react-tic-tac-toe.git
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Learn More
+Install dependencies
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+npm install
 
-To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Code Splitting
+Run the app
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+npm start
 
-### Analyzing the Bundle Size
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Open in browser
+Navigate to http://localhost:3000
 
-### Making a Progressive Web App
+## 🎯 Purpose
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+This project was built to:
 
-### Advanced Configuration
+Practice React fundamentals
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Work with state and conditional rendering
 
-### Deployment
+Implement game logic in a clean and readable way
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Improve component structure
 
-### `npm run build` fails to minify
+## 🛠️ Possible Enhancements
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Add score tracking
+
+Highlight winning combinations
+
+Add single-player mode with AI
+
+Improve animations and styling
+
+## 🤝 Contributions
+
+Feedback and suggestions are welcome. Feel free to open an issue or submit a pull request.
